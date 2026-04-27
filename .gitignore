@@ -1,0 +1,69 @@
+# ── Claude Code ───────────────────────────────────────────────────────────────
+/.claude
+.claude
+
+# ── Mobile App ───────────────────────────────────────────────────────────────
+# Keep source code, ignore build outputs and dependencies
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ────────────────────────────────────────────────────────────────────
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# ── Node.js ───────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# ── Raw dataset (2.2 GB — never commit) ──────────────────────────────────────
+# dataset/raw/
+
+# ── Processed dataset: keep features_dataset.csv (needed by predict.py)
+#    but ignore the large final_dataset.csv ────────────────────────────────────
+dataset/processed/final_dataset.csv
+
+# ── ML training artefacts (not needed at runtime) ────────────────────────────
+ml-module/saved_models/test_predictions.npz
+ml-module/saved_models/anomaly_scores.npz
+
+
+# MobileAppV2 (current version)
+MobileAppV2/node_modules/
+MobileAppV2/.expo/
+MobileAppV2/.expo-shared/
+
+# Android
+MobileAppV2/android/build/
+MobileAppV2/android/app/build/
+MobileAppV2/android/.gradle/
+MobileAppV2/android/local.properties
+MobileAppV2/android/release.keystore
+MobileAppV2/android/app/google-services.json
+MobileAppV2/android/.cxx/
+
+# iOS
+MobileAppV2/ios/build/
+MobileAppV2/ios/Pods/
+MobileAppV2/ios/Podfile.lock
+MobileAppV2/ios/GoogleService-Info.plist
+
+# Metro
+MobileAppV2/.metro-health-check*
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
